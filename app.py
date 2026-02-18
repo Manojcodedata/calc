@@ -18,4 +18,4 @@ if submit:
         elif op=="%":
             st.write("Result:",modulus(a,b))
         else:
-            st.write("Invalid operator")
+            st.write("Invalid operatorssss")
