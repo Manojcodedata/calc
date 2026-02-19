@@ -5,7 +5,7 @@ st.header("Calculator App")
 st.write("This is a calculator app")
 a=st.number_input("Enter first number")
 b=st.number_input("Enter second number")
-op=st.selectbox("select operator",["+","-","*","/","%"])
+op=st.selectbox("select operator",["+","-","*","/","%",'//'])
 submit=st.button("Calculate")
 if submit:
         if op=="+":
