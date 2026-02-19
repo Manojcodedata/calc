@@ -1,5 +1,6 @@
 import streamlit as st
 from calc import *
+
 st.header("Calculator App")
 st.write("This is a calculator app")
 a=st.number_input("Enter first number")
@@ -17,5 +18,7 @@ if submit:
             st.write("Result:",divide(a,b))
         elif op=="%":
             st.write("Result:",modulus(a,b))
+        elif op=='//':
+            st.write("Result:",floor_div(a,b))
         else:
             st.write("Invalid operatorssss")
